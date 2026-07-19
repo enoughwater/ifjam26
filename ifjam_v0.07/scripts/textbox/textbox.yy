@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"textbox",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"textbox",
+  "parent":{
+    "name":"ifjam_v0.07",
+    "path":"ifjam_v0.07.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
